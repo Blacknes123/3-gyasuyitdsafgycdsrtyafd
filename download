@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.properties
+.DS_Store
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/

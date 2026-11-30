@@ -1,0 +1,9 @@
+{
+	"category.renderfixed.main": "RenderFixed",
+	"key.renderfixed.spear_swap": "Spear Swap",
+	"screen.renderfixed.config.title": "RenderFixed Settings",
+	"option.renderfixed.enabled": "Spear Swap Enabled",
+	"option.renderfixed.swing_hand": "Swing Main Hand",
+	"option.renderfixed.reset_cooldown": "Reset Attack Cooldown",
+	"button.renderfixed.done": "Done"
+}

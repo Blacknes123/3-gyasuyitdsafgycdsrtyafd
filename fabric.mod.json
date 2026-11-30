@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "renderfixed",
+	"version": "${version}",
+	"name": "RenderFixed",
+	"description": "Client-side utility mod providing fast Spear Swap hotbar sequencing.",
+	"authors": [
+		"RenderFixed"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.renderfixed.RenderFixedClient"
+		],
+		"modmenu": [
+			"com.renderfixed.compat.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "${minecraft_version}",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
