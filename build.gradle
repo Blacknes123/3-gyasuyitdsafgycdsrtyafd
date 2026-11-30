@@ -16,10 +16,6 @@ repositories {
 		name = 'Fabric'
 		url = 'https://maven.fabricmc.net/'
 	}
-	maven {
-		name = 'TerraformersMC'
-		url = 'https://maven.terraformersmc.net/'
-	}
 }
 
 dependencies {
